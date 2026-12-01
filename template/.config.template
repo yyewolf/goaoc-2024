@@ -1,2 +1,2 @@
 AOC_YEAR={{.CurrentYear}}
-BENCH_FLAGS=-bench=. -benchmem -benchtime=5s
+AOC_BENCH_FLAGS=-bench=. -benchmem -benchtime=5s
