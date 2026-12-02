@@ -1,5 +1,5 @@
 ![](https://img.shields.io/github/last-commit/yyewolf/goaoc-2024?style=flat-square)
-![](https://img.shields.io/badge/day%20📅-%!s(int=1)-blue)
+![](https://img.shields.io/badge/day%20📅-%!s(int=2)-blue)
 ![](https://img.shields.io/badge/stars%20⭐-0-yellow)
 ![](https://img.shields.io/badge/days%20completed-0-red)
 
@@ -25,7 +25,7 @@ Welcome to my Advent of Code repository, I've made this repo using my own [templ
 | Day | Part One | Part Two |
 | --- | :------: | :------: |
 | [Day 1](/2026/day01) | `6401.00 ns`/`0 B`/`0 allocs` | `6255.00 ns`/`0 B`/`0 allocs`|
-| [Day 2](/2026/day02) | | |
+| [Day 2](/2026/day02) | `6814.00 ns`/`0 B`/`0 allocs` | `0.24 ns`/`0 B`/`0 allocs`|
 | [Day 3](/2026/day03) | | |
 | [Day 4](/2026/day04) | | |
 | [Day 5](/2026/day05) | | |
