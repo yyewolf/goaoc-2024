@@ -1,16 +1,13 @@
 module aocli
 
-go 1.23.4
+go 1.27.4
 
 require (
 	github.com/caarlos0/env/v9 v9.0.0
-	github.com/joho/godotenv v1.5.1
-	github.com/pkg/term v1.1.0
-)
-
-require (
 	github.com/go-git/go-git/v5 v5.11.0
+	github.com/joho/godotenv v1.5.1
 	github.com/microcosm-cc/bluemonday v1.0.26
+	github.com/pkg/term v1.1.0
 	github.com/spf13/cobra v1.8.0
 	golang.org/x/sys v0.15.0
 	golang.org/x/tools v0.13.0
