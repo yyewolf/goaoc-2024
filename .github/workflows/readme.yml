@@ -11,12 +11,12 @@ jobs:
     environment: AOC
     steps:
     - name: Checkout Repository
-      uses: actions/checkout@v2
+      uses: actions/checkout@v4
 
     - name: Set up Go
-      uses: actions/setup-go@v2
+      uses: actions/setup-go@v5
       with:
-        go-version: 1.21.5  # Specify the Go version you need
+        go-version: 1.27.4  # Keep in sync with go.mod
 
     - name: Generate readmes
       run: |

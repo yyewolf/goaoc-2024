@@ -11,7 +11,7 @@ import (
 
 var (
 	formatBadgeLatestCommit = "![](https://img.shields.io/github/last-commit/%s/%s?style=flat-square)"
-	formatBadgeCurrentDay   = "![](https://img.shields.io/badge/day 📅-%s-blue)"
+	formatBadgeCurrentDay   = "![](https://img.shields.io/badge/day 📅-%d-blue)"
 	formatBadgeStars        = "![](https://img.shields.io/badge/stars ⭐-%d-yellow)"
 	formatBadgeDays         = "![](https://img.shields.io/badge/days completed-%d-red)"
 )

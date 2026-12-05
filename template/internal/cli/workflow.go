@@ -1,6 +1,7 @@
 package cli
 
 import (
+	"aocli/template/internal/config"
 	"aocli/template/internal/markdown"
 	"fmt"
 	"os"
@@ -15,6 +16,11 @@ var cmdWorkflow = &cobra.Command{
 	Use:   "workflow",
 	Short: "Run the workflow",
 	Run: func(cmd *cobra.Command, args []string) {
+		if config.C.Secrets.AocSession == "" {
+			fmt.Fprintln(os.Stderr, "🚨 AOC_SECRETS_SESSION is empty, cannot fetch stars — set the GitHub environment secret or template/.config.secrets")
+			os.Exit(1)
+		}
+
 		// List folders that match the pattern "20[0-9][0-9]" but are not the current years
 		folders, err := os.ReadDir(".")
 		if err != nil {
